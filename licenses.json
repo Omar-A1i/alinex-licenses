@@ -1,7 +1,21 @@
 {
   "product": "ALINEX",
   "format": 1,
-  "updated": "2026-12-08T00:00:00Z",
+  "updated": "2026-12-08T16:01:19Z",
   "notice": "ALINEX licence registry. Entries are signed by the publisher; editing this file cannot create or extend a licence.",
-  "licenses": []
+  "licenses": [
+    {
+      "ExpiryDate": null,
+      "IssueDate": "2026-12-08T00:00:00",
+      "id": "ALX-2026-0001",
+      "machine": "b94ae161ff17416cd81bf5ec2cfea46620dc773f838d6d5d9c4a40f81f612a8c",
+      "edition": "Professional",
+      "modules": "AI,STR,DOC,BIM,CAD",
+      "issued": "2026-12-08",
+      "expires": "",
+      "status": "active",
+      "holder": "jJ2wSbaF49wMGavF6iMq7H3Ar+OI27NzeR9gkVALoIQ=",
+      "signature": "rywx/lzEtlxU9Ey6dZbMs4ifDJn0mVqR+hqIx3piIJTknrsTdJC26Jmp1Zq0Dr+dkCZ23cB67SBzCEM2HluogyhgRQF/oLJ6UbPci8bZO3uzDAsI+QJiMbmVZy+7Y1RMcf+Lg/4d66cCri8wtGtGKbjTsgUXEOUuPzrVS7M8LpnUuSYIVU0x4v26aczmjXl2R9lbvWMqLVyeKSuTAb/9WXplRqdpgkOsBF+AP1lbvb38UdJ2DZxgNOBiEOwpkGiEu5V0b8BZTCMNz/x8Q4jg126lnemGxPN7Jaz38yKgd4kiqkSjUVSaZv0c9ClON99/3Q4l5jkTRMd9IeL6DEd7o+eZuxuumKJbkxKCpt6NK9d5zK3aX+GtHPuGj3YkMYAnkpSV1IthvUIwzbNfQhmuLKIDxPcycd8NYvb1TpZ10LpcLsg4OT0HJCVFiGDHZXXWRlmdMvEMp5ReXaN+9oarTfP8/X6r9a/Lx6M9D8XoliF/x4Z7ENYEovoDtqEhkoIK"
+    }
+  ]
 }
